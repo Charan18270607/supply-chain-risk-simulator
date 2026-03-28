@@ -1,0 +1,6 @@
+online_retail_II.csv
+retail.db
+model.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
